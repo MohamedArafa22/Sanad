@@ -1,0 +1,645 @@
+{
+  "schema_version": "1.0",
+  "document": {
+    "document_id": "SL-KB-004",
+    "title": "Order Management Policy",
+    "company": "Kemet Market",
+    "language": "en",
+    "version": "2.0",
+    "effective_date": "2027-01-01",
+    "last_reviewed": "2026-12-01",
+    "classification": "public",
+    "source_pdf": "SL-KB-004 - Order Management Policy.pdf",
+    "source_markdown": "SL-KB-004_en.md"
+  },
+  "sections": [
+    {
+      "section_id": "SL-KB-004-en-000",
+      "section_number": "",
+      "title": "SL-KB-004 - Order Management Policy",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-000-001",
+          "content_type": "paragraph",
+          "text": "This policy explains how orders are placed, confirmed, tracked, changed and cancelled. The key rule: a customer can cancel for free until the order is Shipped, and can change the delivery address once while the order is Confirmed or Processing.",
+          "source_page": 1,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 1
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-001",
+      "section_number": "1",
+      "title": "Purpose and Scope",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-001-001",
+          "content_type": "paragraph",
+          "text": "This policy describes the life of an order on Kemet Market, from checkout to delivery: how an order is placed and confirmed, the order statuses, when it can be changed or cancelled, how it is tracked and how problems with an order are reported.",
+          "source_page": 1,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 1
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-002",
+      "section_number": "2",
+      "title": "Key Terms",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-002-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Business Day",
+                "Any day from Saturday to Thursday, excluding official Egyptian public holidays. Every period expressed in days in this policy library is counted in Business Days unless it is expressly called \"calendar days\"."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r01"
+            },
+            {
+              "cells": [
+                "Delivered",
+                "The moment the courier hands the parcel to the customer or an authorised recipient and the order status in the app changes to Delivered."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r02"
+            },
+            {
+              "cells": [
+                "Kemet-Fulfilled / Seller-Fulfilled",
+                "Kemet-Fulfilled items are stored, packed and dispatched by Kemet Market. Seller-Fulfilled items are sold by independent marketplace sellers who pack and hand the parcel to the courier. The product page shows which applies."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r03"
+            },
+            {
+              "cells": [
+                "Delayed Order",
+                "An order that has not been Delivered within 3 Business Days after the latest estimated delivery date shown at checkout."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r04"
+            },
+            {
+              "cells": [
+                "Kemet Credit",
+                "A prepaid balance in the customer's Kemet Market account that can be used on future orders. It cannot be withdrawn as cash or transferred to another account. Credit issued as a refund is valid for 24 months; promotional credit is valid for the period shown when it is issued (normally 90 days)."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r05"
+            },
+            {
+              "cells": [
+                "Delivery Code",
+                "A 4-digit code sent by SMS and shown in the app when an order is Out for Delivery. It is given only to the courier, in person, at the moment of handover. Kemet Market never asks for it by phone, chat or message."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-002-001-r06"
+            }
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-003",
+      "section_number": "3",
+      "title": "Placing and Confirming an Order",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-003-001",
+          "content_type": "list",
+          "items": [
+            "An account is required to place an order. Guest checkout is not available.",
+            "At checkout the customer confirms the delivery address and a working mobile number, chooses Standard Delivery, Express Delivery or a Kemet Pickup Point, selects a payment method and reviews the total, including delivery and COD fees.",
+            "After the order is placed the customer receives an order number in the format KM-00000000 by SMS, email and in the app. The order is Confirmed when payment is received, or, for Cash on Delivery, when the order is accepted.",
+            "Order limits: up to 10 units of the same product, up to 30 products in one order, and a maximum value of EGP 15,000 for Cash on Delivery orders. Orders of more than 20 units of one product are handled by the business sales team.",
+            "Cash on Delivery orders above EGP 5,000 must be confirmed by the customer in the app, by replying to the SMS or through an automatic call. An order that is not confirmed within 24 hours is cancelled automatically.",
+            "Some orders are held in Under Review status for up to 24 hours for an automatic security check. The customer is notified when the review ends.",
+            "The price shown when the order is Confirmed applies to the order. If a price is clearly a mistake, Kemet Market may cancel the order before it is Shipped and refund it in full (Payment & Billing Policy, Section 4)."
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-004",
+      "section_number": "4",
+      "title": "Order Statuses",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-004-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Status",
+            "Meaning",
+            "Can the customer cancel?",
+            "Can the address be changed?"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Pending Payment",
+                "The order is placed but the online payment is not complete. It is cancelled automatically after 60 minutes (24 hours for Fawry).",
+                "Yes",
+                "Yes"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r01"
+            },
+            {
+              "cells": [
+                "Under Review",
+                "An automatic security check, up to 24 hours.",
+                "Yes",
+                "No, wait for the review to end"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r02"
+            },
+            {
+              "cells": [
+                "Confirmed",
+                "Payment received, or the Cash on Delivery order accepted. The delivery estimate starts counting.",
+                "Yes, free of charge",
+                "Yes, once"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r03"
+            },
+            {
+              "cells": [
+                "Processing",
+                "Items are being picked and prepared by Kemet Market or by the seller.",
+                "Yes, free of charge",
+                "Yes, once"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r04"
+            },
+            {
+              "cells": [
+                "Packed",
+                "The parcel is ready for courier pickup.",
+                "Yes, if the courier has not collected it yet",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r05"
+            },
+            {
+              "cells": [
+                "Shipped",
+                "The courier has the parcel. This includes sorting hubs and Out for Delivery.",
+                "No. The customer can refuse the parcel at the door",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r06"
+            },
+            {
+              "cells": [
+                "Delivered",
+                "The parcel was handed over. The Return Window starts the next day.",
+                "No. Use the Refund & Returns Policy",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r07"
+            },
+            {
+              "cells": [
+                "Delivery Failed",
+                "All delivery attempts failed. The parcel returns to the warehouse and the order is cancelled.",
+                "Not applicable",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r08"
+            },
+            {
+              "cells": [
+                "Cancelled",
+                "The order was cancelled. Any payment is refunded (Payment & Billing Policy, Section 6).",
+                "Not applicable",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r09"
+            },
+            {
+              "cells": [
+                "Return Requested / Returned / Refunded",
+                "The stages of a return and refund (Refund & Returns Policy).",
+                "Not applicable",
+                "No"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-004-001-r10"
+            }
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-005",
+      "section_number": "5",
+      "title": "Cancelling an Order",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-005-001",
+          "content_type": "list",
+          "items": [
+            "The customer can cancel in the app (My Orders, Cancel Order), through Sanad or by calling the hotline. Cancellation is free and immediate while the order is Pending Payment, Under Review, Confirmed, Processing or Packed (before courier pickup).",
+            "Once the order is Shipped it cannot be cancelled. The customer can refuse the parcel at the door (Shipping & Delivery Policy, Section 7), or accept it and return it within the Return Window (Refund & Returns Policy).",
+            "Item-level cancellation: in an order with several items, a single item can be cancelled until it is Packed (Kemet-Fulfilled) or until the seller has dispatched it (Seller-Fulfilled). If the remaining value falls below the free-shipping threshold, the delivery fee is added to the order.",
+            "Refunds: a prepaid order that is cancelled is refunded to the original payment method. The refund is initiated within 1 Business Day and arrives according to the destination (Payment & Billing Policy, Section 6). A Cash on Delivery order that is cancelled has nothing to refund.",
+            "Cancellation by Kemet Market: an order can be cancelled by Kemet Market when an item is out of stock, when a seller does not dispatch in time, when a price is clearly a mistake, when payment is not completed in time or when the security check fails. The customer is notified and refunded in full.",
+            "Delayed Orders can be cancelled with a full refund and compensation (Shipping & Delivery Policy, Section 8)."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-006",
+      "section_number": "6",
+      "title": "Changing an Order",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-006-001",
+          "content_type": "list",
+          "items": [
+            "Delivery address and contact number: can be changed once, in the app, while the order is Pending Payment, Confirmed or Processing. If the new address is in another delivery zone, the delivery fee is recalculated and the customer pays or is refunded the difference.",
+            "Payment method: an order can be switched from Cash on Delivery to online payment before it is Shipped. Switching from online payment to Cash on Delivery is not possible. In that case the customer cancels and places a new order.",
+            "Items, quantities, sizes and colours cannot be changed after the order is placed. The customer cancels the item or the order and orders again. Stock and prices may have changed by then.",
+            "Delivery method: a change between Standard Delivery and Express Delivery is not possible after the order is Confirmed.",
+            "Once an order is Packed or Shipped, the address can no longer be changed in the app. The customer can ask the courier to reschedule delivery (Shipping & Delivery Policy, Section 7)."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-007",
+      "section_number": "7",
+      "title": "Tracking and Notifications",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-007-001",
+          "content_type": "list",
+          "items": [
+            "Tracking is available in the app and on the website under My Orders. It shows the status, the courier, the tracking number and the estimated delivery date.",
+            "Notifications are sent when the order is Confirmed, Shipped, Out for Delivery, Delivered, delayed or cancelled. When the order is Out for Delivery the notification includes the 4-digit Delivery Code.",
+            "Tracking can take a few hours to update after a handover between couriers or hubs. If tracking shows no movement, see Section 9 and the Shipping & Delivery Policy, Section 8.3.",
+            "Order history and invoices stay available in the account for 24 months."
+          ],
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-008",
+      "section_number": "8",
+      "title": "Out-of-Stock Items, Seller Orders and Pre-Orders",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-008-001",
+          "content_type": "list",
+          "items": [
+            "Out of stock after the order: if an item turns out to be unavailable, Kemet Market cancels that item, tells the customer and refunds it. If all the items are cancelled, the shipping fee and the COD fee are refunded too.",
+            "Seller orders: Seller-Fulfilled items must be dispatched by the seller within 2 Business Days of Confirmation. If the seller does not dispatch in time, the item is cancelled and refunded in full. Returns and refunds follow the same rules as Kemet-Fulfilled items.",
+            "Split shipments: an order can arrive in several parcels. Each parcel has its own tracking number and the delivery fee is charged once per order.",
+            "Pre-orders are paid when the order is placed and shipped from the release date shown on the product page. They can be cancelled at any time before they are Shipped."
+          ],
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-009",
+      "section_number": "9",
+      "title": "Reporting a Problem With an Order",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-009-001",
+          "content_type": "list",
+          "items": [
+            "Missing items, wrong items and damage in transit: report within 48 hours of delivery in the app (My Orders, Report a Problem) with photos. Reports made later are still reviewed but can need extra evidence.",
+            "Defective products and return requests: see the Refund & Returns Policy. The Return Window is 14 calendar days after delivery.",
+            "Marked Delivered but not received: contact support the same day. Kemet Market checks the courier's delivery record, including the Delivery Code, and gives an answer within 3 Business Days.",
+            "Late or lost parcel: see the Shipping & Delivery Policy, Section 8."
+          ],
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-010",
+      "section_number": "10",
+      "title": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-010-001",
+          "content_type": "faq",
+          "question": "Until when can I cancel my order?",
+          "answer": "For free until it is Shipped. While it is Packed you can cancel only if the courier has not collected it yet. After it is Shipped you can refuse the parcel at the door.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-002",
+          "content_type": "faq",
+          "question": "Can I change my delivery address?",
+          "answer": "Yes, once, while the order is Confirmed or Processing. If the zone changes, the delivery fee is recalculated.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-003",
+          "content_type": "faq",
+          "question": "Can I add another item to my order?",
+          "answer": "No. Place a new order. Items cannot be added to an existing order.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-004",
+          "content_type": "faq",
+          "question": "Why is my order Under Review?",
+          "answer": "Some orders go through an automatic security check that takes up to 24 hours. You are notified when it ends.",
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-005",
+          "content_type": "faq",
+          "question": "My Cash on Delivery order was cancelled. Why?",
+          "answer": "COD orders above EGP 5,000 must be confirmed within 24 hours. Orders can also be cancelled when COD is switched off after 3 failed COD orders in 90 days.",
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-006",
+          "content_type": "faq",
+          "question": "The app says Delivered but I did not receive the parcel.",
+          "answer": "Contact support the same day. We check the courier's record and reply within 3 Business Days.",
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-010-007",
+          "content_type": "faq",
+          "question": "An item is missing from my parcel.",
+          "answer": "Report it within 48 hours of delivery in the app with photos.",
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-004-en-011",
+      "section_number": "11",
+      "title": "Related Documents and Contact",
+      "blocks": [
+        {
+          "block_id": "SL-KB-004-en-011-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Document ID",
+            "Title"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "SL-KB-001",
+                "Refund & Returns Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-001-r01"
+            },
+            {
+              "cells": [
+                "SL-KB-002",
+                "Shipping & Delivery Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-001-r02"
+            },
+            {
+              "cells": [
+                "SL-KB-003",
+                "Payment & Billing Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-001-r03"
+            },
+            {
+              "cells": [
+                "SL-KB-005",
+                "Account Security Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-001-r04"
+            },
+            {
+              "cells": [
+                "SL-KB-006",
+                "Technical Support Guide"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-001-r05"
+            }
+          ],
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-004-en-011-002",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Channel",
+            "Details"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Sanad virtual assistant",
+                "24/7 in the app and on the website, Arabic and English"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-002-r01"
+            },
+            {
+              "cells": [
+                "Hotline",
+                "19654 - every day, 9:00 AM to 11:00 PM (Cairo time)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-002-r02"
+            },
+            {
+              "cells": [
+                "Live agent chat",
+                "In the app - every day, 9:00 AM to 11:00 PM (Cairo time)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-002-r03"
+            },
+            {
+              "cells": [
+                "Email",
+                "support@kemet-market.example (reply within 1 Business Day)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-002-r04"
+            },
+            {
+              "cells": [
+                "Registered office",
+                "Kemet Digital Commerce S.A.E., Building B12, Smart Village, Km 28 Cairo-Alexandria Desert Road, Giza, Egypt"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-004-en-011-002-r05"
+            }
+          ],
+          "source_page": 5,
+          "source": {
+            "document_id": "SL-KB-004",
+            "pdf": "SL-KB-004 - Order Management Policy.pdf",
+            "language": "en",
+            "page": 5
+          },
+          "subsection": null
+        }
+      ]
+    }
+  ]
+}

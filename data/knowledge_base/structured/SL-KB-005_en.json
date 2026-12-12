@@ -1,0 +1,598 @@
+{
+  "schema_version": "1.0",
+  "document": {
+    "document_id": "SL-KB-005",
+    "title": "Account Security Policy",
+    "company": "Kemet Market",
+    "language": "en",
+    "version": "2.0",
+    "effective_date": "2027-01-01",
+    "last_reviewed": "2026-12-01",
+    "classification": "public",
+    "source_pdf": "SL-KB-005 - Account Security Policy.pdf",
+    "source_markdown": "SL-KB-005_en.md"
+  },
+  "sections": [
+    {
+      "section_id": "SL-KB-005-en-000",
+      "section_number": "",
+      "title": "SL-KB-005 - Account Security Policy",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-000-001",
+          "content_type": "paragraph",
+          "text": "This policy explains how Kemet Market protects customer accounts and how customers can protect themselves: sign-in and password rules, recovery, what to do if an account is compromised, how to recognise scams and how personal data is handled. The key rule: Kemet Market and Sanad never ask for a password, an OTP, a card PIN, a CVV or the Delivery Code by phone, chat or message.",
+          "source_page": 1,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 1
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-001",
+      "section_number": "1",
+      "title": "Purpose and Scope",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-001-001",
+          "content_type": "paragraph",
+          "text": "This policy applies to every customer account on the Kemet Market app and website. It covers account creation, sign-in, recovery, account compromise, fraud awareness, privacy and account closure.",
+          "source_page": 1,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 1
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-002",
+      "section_number": "2",
+      "title": "Key Terms",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-002-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Sanad",
+                "Kemet Market's AI virtual assistant, available 24/7 in Arabic and English in the app and on the website. Sanad answers policy questions and guides customers; it cannot see full card numbers, passwords or one-time codes, and it hands over to a human agent in the situations described in the Technical Support Guide."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-002-001-r01"
+            },
+            {
+              "cells": [
+                "Delivery Code",
+                "A 4-digit code sent by SMS and shown in the app when an order is Out for Delivery. It is given only to the courier, in person, at the moment of handover. Kemet Market never asks for it by phone, chat or message."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-002-001-r02"
+            },
+            {
+              "cells": [
+                "Kemet Credit",
+                "A prepaid balance in the customer's Kemet Market account that can be used on future orders. It cannot be withdrawn as cash or transferred to another account. Credit issued as a refund is valid for 24 months; promotional credit is valid for the period shown when it is issued (normally 90 days)."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-002-001-r03"
+            }
+          ],
+          "source_page": 1,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 1
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-002-002",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "OTP (one-time password)",
+                "A 6-digit code sent by SMS to the registered mobile number. It is valid for 5 minutes and can be used once."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-002-002-r01"
+            },
+            {
+              "cells": [
+                "Compromised account",
+                "An account that someone other than the owner has accessed or used."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-002-002-r02"
+            }
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-003",
+      "section_number": "3",
+      "title": "Creating and Verifying an Account",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-003-001",
+          "content_type": "list",
+          "items": [
+            "An account holder must be at least 18 years old. Each person can have one account, linked to one mobile number.",
+            "The account is created with a mobile number. An email address is optional but recommended because it is used for recovery and invoices. The mobile number is verified with an OTP of 6 digits, valid for 5 minutes.",
+            "A new OTP can be requested up to 3 times per hour. After 5 wrong OTP entries the verification is locked for 30 minutes.",
+            "The customer is responsible for keeping the name, mobile number, email and addresses on the account accurate."
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-004",
+      "section_number": "4",
+      "title": "Signing In, Passwords and Two-Step Verification",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-004-001",
+          "content_type": "list",
+          "items": [
+            "Password rules: at least 8 characters with an uppercase letter, a lowercase letter and a number. The last 5 passwords cannot be reused. A password that is easy to guess, such as a mobile number or 12345678, is rejected.",
+            "After 5 wrong passwords the account is locked for 30 minutes. After 10 wrong passwords in 24 hours the account stays locked until the owner's identity is verified (Section 5).",
+            "Signing in on a new device requires an OTP. At most 5 devices can be signed in at the same time. The app stays signed in until the customer signs out or the account is inactive for 30 days. A website session ends after 24 hours of inactivity.",
+            "In-app verification with an OTP is required to change the password, the mobile number or the email, to add a saved card and to delete the account.",
+            "Two-step verification with an authenticator app can be switched on in Settings, Security. When it is on, it is required at every sign-in from a new device."
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-005",
+      "section_number": "5",
+      "title": "Lockouts and Account Recovery",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-005-001",
+          "content_type": "list",
+          "items": [
+            "Forgotten password: use Forgot Password and receive an OTP by SMS or a reset link by email. The link is valid for 30 minutes. After a reset the account is signed out of all devices.",
+            "Lost or changed mobile number: the number cannot be changed in the app without an OTP sent to the old number. If the old number is no longer available, contact support. The agent verifies identity using at least three items on file: the registered email, the last order number and its amount, and the delivery address. A photo of a national ID may be requested, is used only for verification and is deleted after the check. The review takes up to 3 Business Days.",
+            "How support verifies identity: agents use information on file or send an approval prompt to the Kemet Market app. Agents and Sanad never ask for a password, an OTP, a full card number, a card PIN or a CVV."
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-006",
+      "section_number": "6",
+      "title": "If Your Account Is Compromised",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-006-001",
+          "content_type": "paragraph",
+          "text": "Signs of a compromised account include orders you did not place, a changed address, mobile number or email, sign-in alerts from unknown devices, a password-change message you did not request, and charges you do not recognise.",
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-006-002",
+          "content_type": "list",
+          "items": [
+            "Reset the password and sign out of all devices.",
+            "Call the hotline 19654 or tell Sanad that the account is compromised. Sanad starts a temporary lock after the customer confirms in the app, and a human agent completes the review.",
+            "Report charges within 30 days of the transaction (Payment & Billing Policy, Section 7). If a card number or bank code was shared, call the bank immediately."
+          ],
+          "source_page": 2,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 2,
+            "page_end": 3
+          },
+          "subsection": {
+            "number": "6.1",
+            "title": "What the customer should do"
+          }
+        },
+        {
+          "block_id": "SL-KB-005-en-006-003",
+          "content_type": "list",
+          "items": [
+            "Locks the account at once and stops all orders that are not yet Shipped.",
+            "Removes saved cards and checks changes made to the address, mobile number and email.",
+            "Verifies the case within 3 Business Days. Orders the owner did not place are cancelled and any amount paid is refunded. The refund is initiated within 1 Business Day after verification and follows the timelines in the Payment & Billing Policy, Section 6. Kemet Credit used without permission is restored.",
+            "Restores access after the owner's identity is verified and a new password is set."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": {
+            "number": "6.2",
+            "title": "What Kemet Market does"
+          }
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-007",
+      "section_number": "7",
+      "title": "Fraud, Phishing and Scams",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-007-001",
+          "content_type": "paragraph",
+          "text": "IMPORTANT: Kemet Market employees, couriers and Sanad will NEVER ask you for your password, a login OTP, a bank OTP, a card number, a card PIN, a CVV or your Delivery Code by phone, chat, WhatsApp or SMS. The Delivery Code is given only to the courier, in person, when the parcel is in your hands.",
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-007-002",
+          "content_type": "list",
+          "items": [
+            "Official channels: the Kemet Market app, www.kemet-market.example, the hotline 19654, emails from the kemet-market.example domain and chat with Sanad inside the app.",
+            "Kemet Market never asks a customer to pay outside the app, the website or Fawry, to send money to a personal wallet, to install a remote-control app or to follow a link to claim a prize.",
+            "Common scams: a caller who says a refund is stuck and asks for an OTP; a fake courier who asks for payment or the Delivery Code before arriving; an SMS with a link to a fake Kemet Market page; a seller who asks the buyer to pay outside the platform.",
+            "What to do: end the call, do not click the link, do not share any code, and report the message or call to the hotline or in the app (Help, Report a Suspicious Message). If a code or card detail was already shared, call the bank first and then Kemet Market."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-008",
+      "section_number": "8",
+      "title": "Privacy and Data Protection",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-008-001",
+          "content_type": "list",
+          "items": [
+            "Kemet Market processes personal data in line with Egyptian Personal Data Protection Law No. 151 of 2020.",
+            "Data collected: account details, delivery addresses, order and invoice history, device and app usage information, and payment tokens (not full card numbers). It is used to run orders, deliver parcels, prevent fraud, give support and, where the customer agrees, send offers.",
+            "Data is shared only with those who need it: couriers and Kemet Pickup Points (name, address, mobile number), payment partners, installment providers and marketplace sellers (only what is needed for the order). Kemet Market does not sell personal data.",
+            "Customers can ask to see, correct or delete their data and can object to marketing messages in the app (Settings, Privacy) or through support. Kemet Market answers within 30 days. Some records, such as invoices, are kept for the periods required by Egyptian tax and commercial law.",
+            "If a data breach affects customers, Kemet Market notifies the affected customers and the competent authorities as required by law."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 3
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-009",
+      "section_number": "9",
+      "title": "Account Suspension, Closure and Deletion",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-009-001",
+          "content_type": "list",
+          "items": [
+            "Suspension: Kemet Market may suspend an account for suspected fraud, payment abuse, abusive returns, fake reviews, harassment of staff or couriers, or a security risk. The customer is told the reason, unless the law or an investigation does not allow it. A customer can appeal through support and receives a decision within 5 Business Days.",
+            "Deletion: the customer requests it in Settings, Account, Delete Account, after verifying with an OTP. There is a 14-day cooling-off period. Signing in during this period cancels the deletion. After it the account is deleted and cannot be restored.",
+            "An account cannot be deleted while it has open orders, a refund in progress or an open dispute. Remaining Kemet Credit is lost when the account is deleted. Records that the law requires Kemet Market to keep are retained."
+          ],
+          "source_page": 3,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 3,
+            "page_end": 4
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-010",
+      "section_number": "10",
+      "title": "Frequently Asked Questions",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-010-001",
+          "content_type": "faq",
+          "question": "I did not receive the OTP. What should I do?",
+          "answer": "Wait one minute and request a new code. You can request up to 3 codes per hour. Check that the mobile number is correct and that the phone has signal. See the Technical Support Guide, Section 6.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-002",
+          "content_type": "faq",
+          "question": "My account is locked. How long does it last?",
+          "answer": "After 5 wrong passwords the lock lasts 30 minutes. After 10 wrong passwords in 24 hours the owner must verify identity with support.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-003",
+          "content_type": "faq",
+          "question": "I lost my mobile number. How can I recover my account?",
+          "answer": "Contact support. We verify your identity with your registered email, your last order and your address. The review takes up to 3 Business Days.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-004",
+          "content_type": "faq",
+          "question": "Someone ordered from my account. What now?",
+          "answer": "Reset the password, then call 19654 or tell Sanad. We lock the account, stop the unshipped orders and refund unauthorised payments after verification.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-005",
+          "content_type": "faq",
+          "question": "A caller says he is from Kemet Market and asks for an OTP.",
+          "answer": "Do not share it. Kemet Market never asks for OTPs. End the call and report it to the hotline.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-006",
+          "content_type": "faq",
+          "question": "Can Sanad change my password or phone number?",
+          "answer": "No. Sanad can guide you, but sensitive changes are done by you in the app with an OTP, or by a human agent after identity verification.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-010-007",
+          "content_type": "faq",
+          "question": "How do I delete my account?",
+          "answer": "Go to Settings, Account, Delete Account. There is a 14-day cooling-off period, and the account cannot be deleted with open orders or refunds in progress.",
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-005-en-011",
+      "section_number": "11",
+      "title": "Related Documents and Contact",
+      "blocks": [
+        {
+          "block_id": "SL-KB-005-en-011-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Document ID",
+            "Title"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "SL-KB-001",
+                "Refund & Returns Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-001-r01"
+            },
+            {
+              "cells": [
+                "SL-KB-002",
+                "Shipping & Delivery Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-001-r02"
+            },
+            {
+              "cells": [
+                "SL-KB-003",
+                "Payment & Billing Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-001-r03"
+            },
+            {
+              "cells": [
+                "SL-KB-004",
+                "Order Management Policy"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-001-r04"
+            },
+            {
+              "cells": [
+                "SL-KB-006",
+                "Technical Support Guide"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-001-r05"
+            }
+          ],
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-005-en-011-002",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "Channel",
+            "Details"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "Sanad virtual assistant",
+                "24/7 in the app and on the website, Arabic and English"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-002-r01"
+            },
+            {
+              "cells": [
+                "Hotline",
+                "19654 - every day, 9:00 AM to 11:00 PM (Cairo time)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-002-r02"
+            },
+            {
+              "cells": [
+                "Live agent chat",
+                "In the app - every day, 9:00 AM to 11:00 PM (Cairo time)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-002-r03"
+            },
+            {
+              "cells": [
+                "Email",
+                "support@kemet-market.example (reply within 1 Business Day)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-002-r04"
+            },
+            {
+              "cells": [
+                "Registered office",
+                "Kemet Digital Commerce S.A.E., Building B12, Smart Village, Km 28 Cairo-Alexandria Desert Road, Giza, Egypt"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-005-en-011-002-r05"
+            }
+          ],
+          "source_page": 4,
+          "source": {
+            "document_id": "SL-KB-005",
+            "pdf": "SL-KB-005 - Account Security Policy.pdf",
+            "language": "en",
+            "page": 4
+          },
+          "subsection": null
+        }
+      ]
+    }
+  ]
+}

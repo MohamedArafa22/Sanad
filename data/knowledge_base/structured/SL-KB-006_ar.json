@@ -1,0 +1,955 @@
+{
+  "schema_version": "1.0",
+  "document": {
+    "document_id": "SL-KB-006",
+    "title": "دليل الدعم الفني",
+    "company": "Kemet Market",
+    "language": "ar",
+    "version": "2.0",
+    "effective_date": "2027-01-01",
+    "last_reviewed": "2026-12-01",
+    "classification": "public",
+    "source_pdf": "SL-KB-006 - Technical Support Guide.pdf",
+    "source_markdown": "SL-KB-006_ar.md"
+  },
+  "sections": [
+    {
+      "section_id": "SL-KB-006-ar-000",
+      "section_number": "",
+      "title": "SL-KB-006 - دليل الدعم الفني",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-000-001",
+          "content_type": "paragraph",
+          "text": "يساعد هذا الدليل العملاء وموظفي الدعم على حل المشكلات التقنية في تطبيق كيميت ماركت وموقعها: التعطل ومشكلات الدخول ورمز OTP وأخطاء إتمام الطلب والدفع والإشعارات والتتبع. ويوضح أيضا قنوات الدعم ومدد الاستجابة ومتى يحوّل سند المحادثة إلى موظف خدمة عملاء.",
+          "source_page": 6,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 6
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-001",
+      "section_number": "1",
+      "title": "الغرض والنطاق",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-001-001",
+          "content_type": "paragraph",
+          "text": "يغطي هذا الدليل المشكلات التقنية في تطبيق كيميت ماركت (آيفون وأندرويد) وفي الموقع. وللأسئلة المتعلقة بسياسات الاسترجاع والتوصيل والدفع والطلبات والحسابات راجع بقية مستندات هذه المكتبة.",
+          "source_page": 6,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 6
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-002",
+      "section_number": "2",
+      "title": "المصطلحات الأساسية",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-002-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "المصطلح",
+            "المعنى"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "سند",
+                "المساعد الافتراضي بالذكاء الاصطناعي في كيميت ماركت، متاح على مدار الساعة بالعربية والإنجليزية في التطبيق وعلى الموقع. يجيب سند عن أسئلة السياسات ويرشد العملاء؛ ولا يستطيع رؤية أرقام البطاقات كاملة أو كلمات المرور أو رموز التحقق، ويحوّل المحادثة إلى موظف خدمة عملاء في الحالات الموضحة في دليل الدعم الفني."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-002-001-r01"
+            },
+            {
+              "cells": [
+                "يوم العمل",
+                "أي يوم من السبت إلى الخميس، ما عدا الإجازات الرسمية في مصر. كل المدد الزمنية المذكورة بالأيام في مجموعة السياسات هذه تُحسب بأيام العمل، إلا إذا ذُكر صراحة أنها \"أيام تقويمية\"."
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-002-001-r02"
+            }
+          ],
+          "source_page": 7,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 7
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-003",
+      "section_number": "3",
+      "title": "المنصات المدعومة",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-003-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "المنصة",
+            "الإصدارات المدعومة"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "آيفون وآيباد",
+                "iOS 15 أو أحدث"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-003-001-r01"
+            },
+            {
+              "cells": [
+                "أندرويد",
+                "أندرويد 8.0 أو أحدث"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-003-001-r02"
+            },
+            {
+              "cells": [
+                "الموقع",
+                "أحدث إصدارين من Chrome وSafari وEdge وFirefox"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-003-001-r03"
+            },
+            {
+              "cells": [
+                "اللغات",
+                "العربية والإنجليزية. ويمكن تغيير اللغة من الملف الشخصي، اللغة"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-003-001-r04"
+            },
+            {
+              "cells": [
+                "متطلبات الجهاز",
+                "اتصال بالإنترنت ومساحة تخزين فارغة لا تقل عن 300 ميجابايت للتطبيق"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-003-001-r05"
+            }
+          ],
+          "source_page": 7,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 7
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-003-002",
+          "content_type": "paragraph",
+          "text": "قد تتوقف الإصدارات القديمة من التطبيق عن العمل. وعندما يطلب التطبيق التحديث قم بتثبيته قبل تجربة أي حل آخر. وتتم الصيانة المجدولة بين الساعة 2:00 و4:00 صباحا بتوقيت القاهرة ويُعلن عنها في التطبيق قبلها بـ 24 ساعة على الأقل.",
+          "source_page": 7,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 7
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-004",
+      "section_number": "4",
+      "title": "الحلول الأولى",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-004-001",
+          "content_type": "paragraph",
+          "text": "جرّب هذه الخطوات بالترتيب قبل التواصل مع الدعم. فهي تحل أغلب المشكلات:",
+          "source_page": 7,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 7
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-004-002",
+          "content_type": "procedure",
+          "title": null,
+          "steps": [
+            "تحقق من اتصال الإنترنت. بدّل بين الواي فاي وبيانات الموبايل وأوقف أي VPN.",
+            "حدّث التطبيق إلى أحدث إصدار من App Store أو Google Play.",
+            "أغلق التطبيق تماما وافتحه من جديد، ثم أعد تشغيل الهاتف.",
+            "تأكد من ضبط التاريخ والوقت في الهاتف على الوضع التلقائي. فالتاريخ الخاطئ قد يعطل الدخول والدفع.",
+            "على أندرويد امسح الذاكرة المؤقتة: الإعدادات، التطبيقات، كيميت ماركت، التخزين، مسح الذاكرة المؤقتة. وعلى الآيفون احذف التطبيق وثبّته من جديد.",
+            "إعادة التثبيت آمنة. فالسلة والطلبات والعناوين ورصيد كيميت محفوظة في الحساب وتعود بعد تسجيل الدخول.",
+            "إذا استمرت المشكلة جرّب الموقع من المتصفح لمعرفة هل المشكلة في التطبيق أم في الحساب."
+          ],
+          "source_page": 7,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 7
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-005",
+      "section_number": "5",
+      "title": "مشكلات التطبيق والموقع",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-005-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "المشكلة",
+            "السبب المحتمل",
+            "ما يجب فعله"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "يتعطل التطبيق عند الفتح",
+                "إصدار قديم أو مساحة تخزين قليلة",
+                "حدّث التطبيق وحرر 300 ميجابايت على الأقل ثم أعد التثبيت"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r01"
+            },
+            {
+              "cells": [
+                "شاشة بيضاء أو عدم تحميل المنتجات",
+                "اتصال ضعيف أو ذاكرة مؤقتة تالفة",
+                "بدّل الشبكة وامسح الذاكرة المؤقتة"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r02"
+            },
+            {
+              "cells": [
+                "الصور لا تظهر",
+                "وضع توفير البيانات أو شبكة بطيئة",
+                "أوقف توفير البيانات وأعد التحميل"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r03"
+            },
+            {
+              "cells": [
+                "السلة فارغة بعد تسجيل الدخول",
+                "تم الدخول بحساب أو رقم موبايل مختلف",
+                "تحقق من رقم الموبايل في الملف الشخصي. فلكل حساب سلة خاصة به"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r04"
+            },
+            {
+              "cells": [
+                "البحث لا يعرض نتائج",
+                "فلتر مفعّل أو اختلاف في الإملاء",
+                "أعد ضبط الفلاتر وابحث بالعربية أو بالإنجليزية"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r05"
+            },
+            {
+              "cells": [
+                "النص العربي يظهر بشكل خاطئ أو معكوس",
+                "نظام تشغيل أو خط قديم",
+                "حدّث نظام التشغيل وبدّل لغة التطبيق"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r06"
+            },
+            {
+              "cells": [
+                "التطبيق بطيء",
+                "مساحة قليلة أو تطبيقات كثيرة في الخلفية",
+                "أغلق التطبيقات الأخرى وحرر مساحة وأعد تشغيل الهاتف"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r07"
+            },
+            {
+              "cells": [
+                "تصميم الموقع غير سليم",
+                "متصفح قديم أو إضافة",
+                "حدّث المتصفح وأوقف الإضافات"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-005-001-r08"
+            }
+          ],
+          "source_page": 8,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 8
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-006",
+      "section_number": "6",
+      "title": "مشكلات تسجيل الدخول ورمز OTP",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-006-001",
+          "content_type": "list",
+          "items": [
+            "لم يصل رمز OTP: انتظر 60 ثانية ثم اطلب رمزا جديدا. ويمكن طلب حتى 3 رموز في الساعة. تأكد من صحة رقم الموبايل ووجود شبكة وأن الرسائل من الأرقام المختصرة غير محظورة. وإذا لم يصل بعد ذلك فجرّب مرة أخرى بعد 5 دقائق.",
+            "انتهت صلاحية الرمز (الخطأ E701): الرمز صالح لمدة 5 دقائق ويُستخدم مرة واحدة. اطلب رمزا جديدا.",
+            "كلمة مرور خاطئة أو حساب مقفل: بعد 5 محاولات خاطئة يُقفل الحساب 30 دقيقة. استخدم “نسيت كلمة المرور” بدلا من التخمين. راجع سياسة أمان الحساب، القسم 5.",
+            "لم يصل بريد إعادة تعيين كلمة المرور: تحقق من مجلد الرسائل غير المرغوبة. والرابط صالح لمدة 30 دقيقة.",
+            "تسجيل الخروج غير المتوقع (الخطأ E601): يحدث بعد إعادة تعيين كلمة المرور أو بعد 30 يوما من عدم النشاط أو عند تسجيل الدخول من أكثر من 5 أجهزة. سجّل الدخول من جديد.",
+            "رقم موبايل قديم أو مفقود: راجع سياسة أمان الحساب، القسم 5. ولا يطلب الدعم رمز OTP لمساعدتك."
+          ],
+          "source_page": 8,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 8
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-007",
+      "section_number": "7",
+      "title": "أخطاء إتمام الطلب والدفع",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-007-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "الرمز",
+            "المعنى",
+            "ما يجب فعله"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "E101",
+                "رفض البنك عملية الدفع",
+                "تحقق من الرصيد وبيانات البطاقة وتفعيل الدفع الإلكتروني. جرّب بطاقة أو وسيلة دفع أخرى أو اتصل بالبنك"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r01"
+            },
+            {
+              "cells": [
+                "E102",
+                "فشل التحقق بخاصية 3-D Secure أو انتهت مهلته",
+                "انتظر رمز البنك وأدخله خلال المدة الظاهرة وأعد المحاولة. وتأكد من أن البنك لديه رقم الموبايل الصحيح"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r02"
+            },
+            {
+              "cells": [
+                "E103",
+                "تم إيقاف الدفع بالبطاقة بعد 3 محاولات فاشلة",
+                "انتظر 30 دقيقة أو استخدم وسيلة دفع أخرى"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r03"
+            },
+            {
+              "cells": [
+                "E204",
+                "الكود الترويجي غير صالح أو منتهٍ أو لم يتحقق الحد الأدنى للإنفاق",
+                "راجع شروط الكود. ويمكن استخدام كود واحد فقط لكل طلب"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r04"
+            },
+            {
+              "cells": [
+                "E301",
+                "لا يمكن التوصيل إلى العنوان",
+                "تحقق من المحافظة والحي، واختر عنوانا آخر أو نقطة استلام كيميت"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r05"
+            },
+            {
+              "cells": [
+                "E402",
+                "المنتج غير متوفر أو تم الوصول إلى حد الكمية",
+                "قلّل الكمية (حتى 10 لكل منتج) أو احذف المنتج"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r06"
+            },
+            {
+              "cells": [
+                "E503",
+                "الخدمة غير متاحة مؤقتا",
+                "انتظر بضع دقائق وأعد المحاولة. وراجع شريط الإعلانات في التطبيق للاطلاع على أي صيانة معلنة"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r07"
+            },
+            {
+              "cells": [
+                "E601",
+                "انتهت الجلسة",
+                "سجّل الدخول من جديد"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r08"
+            },
+            {
+              "cells": [
+                "E701",
+                "انتهت صلاحية رمز OTP",
+                "اطلب رمز OTP جديدا"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-007-001-r09"
+            }
+          ],
+          "source_page": 9,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 9
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-007-002",
+          "content_type": "list",
+          "items": [
+            "تم خصم المبلغ ولم يظهر الطلب: لا تدفع مرة أخرى. انتظر 30 دقيقة ثم اتبع سياسة الدفع والفواتير، القسم 5.",
+            "تم الخصم مرتين: راجع سياسة الدفع والفواتير، القسم 7. ويتولى موظف خدمة عملاء هذه الحالة."
+          ],
+          "source_page": 9,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 9
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-008",
+      "section_number": "8",
+      "title": "مشكلات الإشعارات والتتبع",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-008-001",
+          "content_type": "list",
+          "items": [
+            "لا تصل الإشعارات: اسمح بالإشعارات للتطبيق من إعدادات الهاتف، وأوقف توفير البطارية ووضع عدم الإزعاج للتطبيق، وتحقق من الملف الشخصي، الإشعارات.",
+            "التتبع لا يتحدث: قد يستغرق تحديث التتبع بضع ساعات بعد التسليم بين مراكز الفرز. وإذا لم تتحرك الشحنة لمدة 5 أيام عمل بعد تاريخ التوصيل المتوقع فراجع سياسة الشحن والتوصيل، القسم 8.3.",
+            "لم يصل كود التسليم: افتح طلباتي واختر الطلب وابحث عن كود التسليم. ويتوفر الكود عندما يكون الطلب “خارج للتوصيل”. ويُعطى لمندوب التوصيل فقط وجها لوجه.",
+            "التطبيق يعرض تم التسليم ولم تصل الشحنة: راجع سياسة إدارة الطلبات، القسم 9."
+          ],
+          "source_page": 9,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 9
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-009",
+      "section_number": "9",
+      "title": "الإبلاغ عن مشكلة تقنية",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-009-001",
+          "content_type": "paragraph",
+          "text": "لمساعدة الدعم على حل المشكلة بشكل أسرع، أرفق المعلومات التالية مع البلاغ:",
+          "source_page": 9,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 9
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-009-002",
+          "content_type": "list",
+          "items": [
+            "إصدار التطبيق (الملف الشخصي، حول التطبيق) وطراز الجهاز وإصدار نظام التشغيل.",
+            "تاريخ ووقت حدوث المشكلة ورقم الطلب (KM-00000000) ورمز الخطأ إن وُجد.",
+            "لقطة شاشة أو تسجيل للشاشة والخطوات التي أدت إلى المشكلة.",
+            "لا ترسل أبدا كلمة مرور أو رمز OTP أو رقم بطاقة كاملا أو رمز CVV أو كود التسليم في البلاغ."
+          ],
+          "source_page": 9,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 9
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-010",
+      "section_number": "10",
+      "title": "قنوات الدعم ومواعيده ومدد الاستجابة",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-010-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "القناة",
+            "التوفر",
+            "الاستجابة الأولى المستهدفة"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "المساعد الافتراضي سند (التطبيق والموقع)",
+                "على مدار الساعة",
+                "فورية"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-001-r01"
+            },
+            {
+              "cells": [
+                "محادثة مع موظف خدمة عملاء",
+                "يوميا من 9:00 صباحا حتى 11:00 مساء (بتوقيت القاهرة)",
+                "خلال 5 دقائق"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-001-r02"
+            },
+            {
+              "cells": [
+                "الخط الساخن 19654",
+                "يوميا من 9:00 صباحا حتى 11:00 مساء (بتوقيت القاهرة)",
+                "الرد خلال 60 ثانية"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-001-r03"
+            },
+            {
+              "cells": [
+                "البريد الإلكتروني",
+                "تُستقبل الرسائل على مدار الساعة",
+                "خلال يوم عمل واحد"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-001-r04"
+            }
+          ],
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-010-002",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "نوع الحالة",
+            "أمثلة",
+            "مستوى الخدمة"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "عاجلة",
+                "حساب مخترق، معاملة غير معروفة، خصم مبلغ دون طلب",
+                "يرد موظف خدمة عملاء خلال 30 دقيقة في ساعات الدعم"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-002-r01"
+            },
+            {
+              "cells": [
+                "عادية",
+                "أسئلة الطلبات والتوصيل والاسترداد والاسترجاع",
+                "أول رد بشري خلال يوم عمل واحد"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-002-r02"
+            },
+            {
+              "cells": [
+                "فحص تقني",
+                "مشكلة لا يستطيع الدعم حلها وتُحال إلى الفريق التقني",
+                "تحديث بالحالة خلال 3 أيام عمل"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-010-002-r03"
+            }
+          ],
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-011",
+      "section_number": "11",
+      "title": "متى يحوّل سند المحادثة إلى موظف خدمة عملاء",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-011-001",
+          "content_type": "paragraph",
+          "text": "يجيب سند عن أسئلة السياسات والأسئلة التقنية ويرشد العملاء داخل التطبيق. ويستطيع سند بدء طلب إلغاء أو استرجاع بعد أن يؤكد العميل ذلك في التطبيق. ولا يستطيع سند رؤية أرقام البطاقات كاملة أو كلمات المرور أو رموز OTP، ولا تغيير كلمة المرور أو رقم الموبايل أو البريد الإلكتروني، ولا الموافقة على استرداد خارج السياسة.",
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-011-002",
+          "content_type": "paragraph",
+          "text": "يحوّل سند المحادثة إلى موظف خدمة عملاء في الحالات التالية:",
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-011-003",
+          "content_type": "list",
+          "items": [
+            "حساب مخترق أو اشتباه في احتيال أو خصم مكرر أو معاملة غير معروفة.",
+            "استعادة الحساب أو تغيير رقم الموبايل أو البريد الإلكتروني مما يتطلب التحقق من الهوية.",
+            "طلب استثناء أو تعويض خارج السياسات الواردة في هذه المكتبة.",
+            "طلب مسجل “تم التسليم” ولم يستلمه العميل.",
+            "مشكلات سلامة المنتجات (إصابة أو حريق أو سخونة زائدة أو سحب منتج) أو التهديدات القانونية أو شكاوى حماية المستهلك.",
+            "طلب العميل التحدث مع موظف خدمة عملاء.",
+            "لم يحل سند المشكلة بعد محاولتين أو كرر العميل الشكوى نفسها.",
+            "العميل منزعج جدا أو يستخدم ألفاظا مسيئة أو تظهر عليه علامات ضيق."
+          ],
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-011-004",
+          "content_type": "paragraph",
+          "text": "عند التحويل يكتب سند ملخصا قصيرا للحالة حتى لا يضطر العميل إلى تكرارها. وخارج ساعات الدعم توضع الحالة في قائمة الانتظار ويُبلَّغ العميل بموعد الرد المتوقع، وفي الحالات العاجلة يُزوَّد برقم الخط الساخن.",
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-012",
+      "section_number": "12",
+      "title": "الأسئلة الشائعة",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-012-001",
+          "content_type": "faq",
+          "question": "التطبيق يتعطل باستمرار. ماذا أفعل؟",
+          "answer": "حدّث التطبيق وحرر 300 ميجابايت على الأقل وأعد تشغيل الهاتف، وإن لزم الأمر أعد تثبيته. فالسلة والطلبات محفوظة في حسابك.",
+          "source_page": 10,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 10
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-002",
+          "content_type": "faq",
+          "question": "ماذا يعني الخطأ E101؟",
+          "answer": "رفض البنك عملية الدفع. تحقق من الرصيد وبيانات البطاقة وتأكد من تفعيل الدفع الإلكتروني، أو استخدم وسيلة دفع أخرى.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-003",
+          "content_type": "faq",
+          "question": "ماذا يعني الخطأ E103؟",
+          "answer": "تم إيقاف الدفع بالبطاقة لمدة 30 دقيقة بعد 3 محاولات فاشلة. استخدم وسيلة دفع أخرى أو انتظر.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-004",
+          "content_type": "faq",
+          "question": "لماذا يقول التطبيق إن عنواني لا يمكن التوصيل إليه (E301)؟",
+          "answer": "قد يكون الحي خارج نطاق التوصيل. اختر عنوانا آخر أو نقطة استلام كيميت.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-005",
+          "content_type": "faq",
+          "question": "لا يصلني رمز OTP.",
+          "answer": "انتظر 60 ثانية واطلب رمزا جديدا (حتى 3 في الساعة) وتحقق من رقم الموبايل ومن الشبكة.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-006",
+          "content_type": "faq",
+          "question": "ما مواعيد الدعم؟",
+          "answer": "سند متاح على مدار الساعة. وموظفو خدمة العملاء والخط الساخن 19654 يعملون يوميا من 9:00 صباحا حتى 11:00 مساء (بتوقيت القاهرة).",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-007",
+          "content_type": "faq",
+          "question": "هل يمكنني التحدث مع موظف بدلا من سند؟",
+          "answer": "نعم. اطلب من سند التحويل إلى موظف خدمة عملاء في أي وقت، أو اتصل بالخط الساخن.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-012-008",
+          "content_type": "faq",
+          "question": "هل إعادة تثبيت التطبيق آمنة؟",
+          "answer": "نعم. بياناتك محفوظة في حسابك وتعود عند تسجيل الدخول.",
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        }
+      ]
+    },
+    {
+      "section_id": "SL-KB-006-ar-013",
+      "section_number": "13",
+      "title": "المستندات ذات الصلة وطرق التواصل",
+      "blocks": [
+        {
+          "block_id": "SL-KB-006-ar-013-001",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "رقم المستند",
+            "العنوان"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "SL-KB-001",
+                "سياسة الاسترجاع والاسترداد"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-001-r01"
+            },
+            {
+              "cells": [
+                "SL-KB-002",
+                "سياسة الشحن والتوصيل"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-001-r02"
+            },
+            {
+              "cells": [
+                "SL-KB-003",
+                "سياسة الدفع والفواتير"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-001-r03"
+            },
+            {
+              "cells": [
+                "SL-KB-004",
+                "سياسة إدارة الطلبات"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-001-r04"
+            },
+            {
+              "cells": [
+                "SL-KB-005",
+                "سياسة أمان الحساب"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-001-r05"
+            }
+          ],
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        },
+        {
+          "block_id": "SL-KB-006-ar-013-002",
+          "content_type": "table",
+          "title": null,
+          "columns": [
+            "القناة",
+            "التفاصيل"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "المساعد الافتراضي سند",
+                "على مدار الساعة في التطبيق وعلى الموقع، بالعربية والإنجليزية"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-002-r01"
+            },
+            {
+              "cells": [
+                "الخط الساخن",
+                "19654 - يوميا من 9:00 صباحا حتى 11:00 مساء (بتوقيت القاهرة)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-002-r02"
+            },
+            {
+              "cells": [
+                "المحادثة مع موظف",
+                "داخل التطبيق - يوميا من 9:00 صباحا حتى 11:00 مساء (بتوقيت القاهرة)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-002-r03"
+            },
+            {
+              "cells": [
+                "البريد الإلكتروني",
+                "support@kemet-market.example (الرد خلال يوم عمل واحد)"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-002-r04"
+            },
+            {
+              "cells": [
+                "المقر الرسمي",
+                "كيميت للتجارة الرقمية (شركة مساهمة مصرية)، مبنى B12، القرية الذكية، الكيلو 28 طريق القاهرة - الإسكندرية الصحراوي، الجيزة، مصر"
+              ],
+              "structured_data": null,
+              "row_id": "SL-KB-006-ar-013-002-r05"
+            }
+          ],
+          "source_page": 11,
+          "source": {
+            "document_id": "SL-KB-006",
+            "pdf": "SL-KB-006 - Technical Support Guide.pdf",
+            "language": "ar",
+            "page": 11
+          },
+          "subsection": null
+        }
+      ]
+    }
+  ]
+}

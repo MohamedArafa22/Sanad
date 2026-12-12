@@ -1,0 +1,33 @@
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: sanad_postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: sanad_db
+      POSTGRES_USER: sanad_user
+      POSTGRES_PASSWORD: sanad_dev_password
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: sanad_qdrant
+    restart: unless-stopped
+
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+volumes:
+  postgres_data:
+  qdrant_data:

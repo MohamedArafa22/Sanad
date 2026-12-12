@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Data
+data/raw/
+data/processed/
+data/evaluation/
+data/knowledge_base/raw/
+
+# Keep empty directories
+!.gitkeep
