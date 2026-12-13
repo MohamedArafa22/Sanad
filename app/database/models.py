@@ -194,3 +194,180 @@ class AuditLog(Base):
         server_default=func.now(),
         nullable=False
     )
+
+
+class TicketMessage(Base):
+    __tablename__ = "ticket_messages"
+
+    id: Mapped[int] = mapped_column(
+        Integer,
+        primary_key=True,
+        index=True
+    )
+
+    ticket_id: Mapped[int] = mapped_column(
+        Integer,
+        ForeignKey("tickets.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True
+    )
+
+    sender_type: Mapped[str] = mapped_column(
+        String(30),
+        nullable=False
+    )
+
+    sender_user_id: Mapped[int | None] = mapped_column(
+        Integer,
+        ForeignKey("users.id", ondelete="SET NULL"),
+        nullable=True
+    )
+
+    content: Mapped[str] = mapped_column(
+        Text,
+        nullable=False
+    )
+
+    is_internal: Mapped[bool] = mapped_column(
+        Boolean,
+        default=False,
+        server_default="false",
+        nullable=False
+    )
+
+    created_at: Mapped[DateTime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False
+    )
+
+    __table_args__ = (
+        CheckConstraint(
+            "sender_type IN ('customer', 'support_agent', 'ai', 'system')",
+            name="check_ticket_message_sender_type"
+        ),
+    )
+
+
+class AIRecommendation(Base):
+    __tablename__ = "ai_recommendations"
+
+    id: Mapped[int] = mapped_column(
+        Integer,
+        primary_key=True,
+        index=True
+    )
+
+    ticket_id: Mapped[int] = mapped_column(
+        Integer,
+        ForeignKey("tickets.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True
+    )
+
+    draft_response: Mapped[str] = mapped_column(
+        Text,
+        nullable=False
+    )
+
+    rationale: Mapped[str | None] = mapped_column(
+        Text,
+        nullable=True
+    )
+
+    suggested_action: Mapped[str | None] = mapped_column(
+        String(50),
+        nullable=True
+    )
+
+    action_payload: Mapped[dict | None] = mapped_column(
+        JSON,
+        nullable=True
+    )
+
+    citations: Mapped[list | None] = mapped_column(
+        JSON,
+        nullable=True
+    )
+
+    status: Mapped[str] = mapped_column(
+        String(30),
+        default="pending",
+        server_default="pending",
+        nullable=False
+    )
+
+    created_at: Mapped[DateTime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False
+    )
+
+    updated_at: Mapped[DateTime | None] = mapped_column(
+        DateTime(timezone=True),
+        onupdate=func.now(),
+        nullable=True
+    )
+
+    __table_args__ = (
+        CheckConstraint(
+            "status IN ('pending', 'approved', 'edited', 'cancelled')",
+            name="check_ai_recommendation_status"
+        ),
+    )
+
+
+class ApprovalRecord(Base):
+    __tablename__ = "approval_records"
+
+    id: Mapped[int] = mapped_column(
+        Integer,
+        primary_key=True,
+        index=True
+    )
+
+    recommendation_id: Mapped[int] = mapped_column(
+        Integer,
+        ForeignKey("ai_recommendations.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True
+    )
+
+    reviewer_user_id: Mapped[int | None] = mapped_column(
+        Integer,
+        ForeignKey("users.id", ondelete="SET NULL"),
+        nullable=True
+    )
+
+    decision: Mapped[str] = mapped_column(
+        String(30),
+        nullable=False
+    )
+
+    original_response: Mapped[str] = mapped_column(
+        Text,
+        nullable=False
+    )
+
+    edited_response: Mapped[str | None] = mapped_column(
+        Text,
+        nullable=True
+    )
+
+    comment: Mapped[str | None] = mapped_column(
+        Text,
+        nullable=True
+    )
+
+    created_at: Mapped[DateTime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        nullable=False
+    )
+
+    __table_args__ = (
+        CheckConstraint(
+            "decision IN ('approved', 'edited', 'cancelled')",
+            name="check_approval_record_decision"
+        ),
+    )
